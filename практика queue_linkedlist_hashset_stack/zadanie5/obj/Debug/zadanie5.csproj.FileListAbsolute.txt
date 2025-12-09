@@ -1,0 +1,7 @@
+D:\Практика МДК Огурцов\zadanie5\bin\Debug\zadanie5.exe.config
+D:\Практика МДК Огурцов\zadanie5\bin\Debug\zadanie5.exe
+D:\Практика МДК Огурцов\zadanie5\bin\Debug\zadanie5.pdb
+D:\Практика МДК Огурцов\zadanie5\obj\Debug\zadanie5.csproj.AssemblyReference.cache
+D:\Практика МДК Огурцов\zadanie5\obj\Debug\zadanie5.csproj.CoreCompileInputs.cache
+D:\Практика МДК Огурцов\zadanie5\obj\Debug\zadanie5.exe
+D:\Практика МДК Огурцов\zadanie5\obj\Debug\zadanie5.pdb
